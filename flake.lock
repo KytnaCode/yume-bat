@@ -1,0 +1,48 @@
+{
+  "nodes": {
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1785318670,
+        "narHash": "sha256-dN6Ou5x/+23FZLEpYP3IffO+NyJFzUlGumt1uu3MMaY=",
+        "owner": "nixos",
+        "repo": "nixpkgs",
+        "rev": "0954f7ee2f6bb3dc7d4e3d0d8bcb8fd4bde4cfc5",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nixos",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "nixpkgs": "nixpkgs",
+        "sublime-theme-yml": "sublime-theme-yml"
+      }
+    },
+    "sublime-theme-yml": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1785535042,
+        "narHash": "sha256-tNDIypvSOGQgh+21peLZ7at0GzI2aDhoqnDpakF/lUU=",
+        "owner": "kytnacode",
+        "repo": "sublime-theme-yml",
+        "rev": "5dec58fa7ae6d59f94cfcbc3e52200dc2045e398",
+        "type": "github"
+      },
+      "original": {
+        "owner": "kytnacode",
+        "repo": "sublime-theme-yml",
+        "type": "github"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}

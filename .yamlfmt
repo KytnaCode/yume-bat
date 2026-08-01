@@ -1,0 +1,16 @@
+continue_on_error: false
+extensions:
+    - yml
+include: [bat-yume.yml]
+line_ending: lf
+formatter:
+    disable_alias_key_correction: false
+    eof_newline: false
+    include_document_start: false
+    indent: 2
+    line_ending: lf
+    max_line_length: 120
+    pad_line_comments: 1
+    retain_line_breaks_single: true
+    trim_trailing_whitespace: true
+    type: basic

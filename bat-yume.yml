@@ -1,0 +1,198 @@
+variables:
+  # Pinks
+  hot_magenta: "#E92E98"
+  neon_orchid: "#F351AD"
+  carnation_pink: "#F978C1"
+  bubblegum_pink: "#FCA7D7"
+  cotton_candy: "#FFE2F2"
+
+  # Purples
+  vivid_amethyst: "#AD31D9"
+  bright_orchid: "#C355EA"
+  psychedelic_purple: "#D47BF4"
+  pastel_lavender: "#E5A9FA"
+  pale_thistle: "#F7E3FE"
+
+  # Reds
+  electric_crimson: "#FA3149"
+  watermelon_red: "#FC5569"
+  coral_pink: "#FC5569"
+  soft_salmon: "#FEA8B2"
+  blush_whisper: "#FFE3E6"
+
+  # Greens
+  hint_of_mint: "#82EA7D"
+  celadon_mist: "#9BEE97"
+  pale_pistachio: "#B4F2B1"
+  soft_mint: "#CDF7CB"
+  light_matcha: "#E6FBE5"
+
+  # Yellows
+  cream_chiffon: "#FFBB00"
+  pale_buttercream: "#FFCA39"
+  chiffon_yellow: "#FFD664"
+  soft_primrose: "#FFDC7B"
+  pastel_canary: "#FFEAB2"
+
+  # Blues
+  bright_periwinkle: "#9B86F8"
+  soft_lavender_blue: "#AF9EF9"
+  pastel_indigo: "#C3B6FB"
+  sweet_iris: "#D7CFFC"
+  glacial_blue: "#EBE7FE"
+
+  # Magenta
+  # psychedelic_purple
+  light_orchid: "#DD95F6"
+  bright_lilac: "#E5B0F8"
+  pale_heather: "#EECAFB"
+  white_orchid: "#F6E5FD"
+
+  # Cyan
+  bright_turquoise: "#66E7E7"
+  electric_aquamarine: "#85ECEC"
+  pale_cyan: "#A3F1F1"
+  ice_blue: "#C2F5F5"
+  water_vapor: "#E0FAFA"
+
+  # Bases
+  alabaster_pink: "#FAEFF5"
+  white_rose_dust: "#F5DFEA"
+  male_pauve_mist: "#F0CFE0"
+  soft_orchid_pink: "#EBBFD5"
+  pastel_rose_quartz: "#E6AFCB"
+  antique_rose: "#B88CA2"
+  dusty_rose_wood: "#8A697A"
+  muted_eggplant: "#5C4651"
+  dark_plum_charcoal: "#2E2329"
+
+  # Foreground
+  yume_text: "$dark_plum_charcoal"
+  yume_subtext: "$dusty_rose_wood"
+
+  # Semantic
+  yume_success: "$hint_of_mint"
+  yume_warning: "$cream_chiffon"
+  yume_error: "$electric_crimson"
+  yume_info: "$carnation_pink"
+
+theme:
+  name: yume
+  global_settings:
+    background: $alabaster_pink
+    foreground: $dark_plum_charcoal
+  settings:
+    BasicText:
+      scopes:
+        - text
+        - source
+        - variable.other.readwrite
+        - punctuation.definition.variable
+      foreground: $yume_text
+    ParenthesisBracketsBraces:
+      scopes:
+        - punctuation
+      foreground: $yume_text
+      font_style: ""
+    Comments:
+      scopes:
+        - comment
+        - punctuation.definition.comment
+      foreground: $yume_subtext
+      font_style: italic
+    Strings:
+      scopes:
+        - string
+        - punctuation.definition.string
+      foreground: $carnation_pink
+    Escape:
+      scopes:
+        - constant.character.escape
+      foreground: $vivid_amethyst
+    BooleansConstantsNumbers:
+      scopes:
+        - constant.numeric
+        - variable.other.constant
+        - entity.name.constant
+        - constant.language.boolean
+        - constant.language.false
+        - constant.language.true
+        - keyword.other.unit.user-defined
+        - keyword.other.unit.suffix.floating-point
+        - meta.enum variable.other.readwrite
+      foreground: $neon_orchid
+    BuiltinTypes:
+      scopes:
+        - support.type.primitive
+        - storage.type
+        - storage.modifier
+        - constant.language
+        - support.type.builtin
+      foreground: $neon_orchid
+    KeywordAndDocAttributes:
+      scopes:
+        - keyword
+        - keyword.operator.word
+        - keyword.operator.new
+        - variable.language.super
+        - punctuation.definition.keyword
+        - support.function.builtin
+        - entity.other.attribute-name.documentation
+        - entity.name.tag.documentation
+      foreground: $bright_orchid
+      font_style: ""
+    Punctuation:
+      scopes:
+        - keyword.operator
+        - punctuation.accessor
+        - punctuation.definition.generic
+        - meta.function.closure punctuation.section.parameters
+        - punctuation.definition.tag
+        - punctuation.separator.key-value
+      foreground: $yume_subtext
+    Operator:
+      scopes:
+        - keyword.operator
+      foreground: $bright_orchid
+    Function:
+      scopes:
+        - entity.name.function
+        - meta.function-call.method
+        - support.function
+        - support.function.misc
+        - variable.function
+      foreground: $bright_periwinkle
+    ClassesAndEnum:
+      scopes:
+        - entity.name.class
+        - entity.other.inherited-class
+        - support.class
+        - meta.function-call.constructor
+        - entity.name.struct
+        - entity.name.enum
+      foreground: $bright_periwinkle
+    ObjectProperties:
+      scopes:
+        - meta.property.object
+      foreground: $bright_orchid
+    Types:
+      scopes:
+        - meta.type
+        - meta.type-alias
+        - support.type
+        - entity.name.type
+        - punctuation.definition.typeparameters
+      foreground: $bright_periwinkle
+    Decorators:
+      scopes:
+        - meta.annotation variable.function
+        - meta.annotation variable.annotation.function
+        - meta.annotation punctuation.definition.annotation
+        - meta.decorator
+        - punctuation.decorator
+      foreground: $vivid_amethyst
+    Parameters:
+      scopes:
+        - variable.parameter
+        - meta.function.parameters
+      foreground: $neon_orchid
