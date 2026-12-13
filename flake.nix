@@ -10,6 +10,7 @@
   };
 
   outputs = {
+    self,
     nixpkgs,
     sublime-theme-yml,
     ...
@@ -27,5 +28,22 @@
         ];
       };
     });
+
+    # Home Manager module compatible.
+    batThemes = rec {
+      default = yume-bat;
+
+      yume-bat = {
+        src = self;
+        file = "themes/yume.tmTheme";
+      };
+    };
+
+    # Direct file.
+    batThemeFiles = rec {
+      default = yume-bat;
+
+      yume-bat = self + "/themes/yume.tmTheme";
+    };
   };
 }
