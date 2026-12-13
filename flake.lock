@@ -29,11 +29,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1785535042,
-        "narHash": "sha256-tNDIypvSOGQgh+21peLZ7at0GzI2aDhoqnDpakF/lUU=",
+        "lastModified": 1797145901,
+        "narHash": "sha256-ZkMe5Bi15Qwspx633PeeiiufQoqiUrkENkaEEPlzn5M=",
         "owner": "kytnacode",
         "repo": "sublime-theme-yml",
-        "rev": "5dec58fa7ae6d59f94cfcbc3e52200dc2045e398",
+        "rev": "be1c2971a074a5702e82242bb6e66e9fe864640c",
         "type": "github"
       },
       "original": {
